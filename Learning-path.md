@@ -1,0 +1,21 @@
+# Learning
+
+Document hold Java's topics which are planned to be learned.
+
+## Schedule
+
+| Topic | Description | Start date | Finished |
+|-------|-------------|------------|----------|
+|Collections| Basic collections, Interfaces & the most popular implementation, key features of List, Set as well as Map| 19.08.2021 | No |
+
+## Topic proposition
+
+Vote on topic from 1 to 5.
+
+|Topic|Patrycja|Andrzej|
+|-----|--------|-------|
+|Advanced Collections||2|
+|Exception in Java||4|
+|JVM & Garbage collector||2|
+|java.lang package||3|
+|java.util package apart from collections||4|
