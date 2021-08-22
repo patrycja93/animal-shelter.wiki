@@ -6,7 +6,7 @@ Document hold Java's topics which are planned to be learned.
 
 | Topic | Description | Start date | Finished |
 |-------|-------------|------------|----------|
-|Collections| Basic collections, Interfaces & the most popular implementation, key features of List, Set as well as Map| 19.08.2021 | No |
+|Collections| Basic collections, Interfaces & the most popular implementations, key features of List, Set as well as Map.| 19.08.2021 | No |
 
 ## Topic proposition
 
