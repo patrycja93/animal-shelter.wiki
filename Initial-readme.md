@@ -28,5 +28,6 @@ All information regarding animals and keepers will be hold in a database on a se
 
 1. How can I run the project?
 
+## Authors:
 
 
