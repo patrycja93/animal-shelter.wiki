@@ -15,8 +15,8 @@ Vote on topic from 1 to 5.
 
 |Topic|Patrycja|Andrzej|Taken|
 |-----|--------|-------|
-|Advanced Collections||2|
+|Advanced Collections||2||
 |Exception in Java||4|yes|
-|JVM & Garbage collector||2|
-|java.lang package||3|
-|java.util package apart from collections||4|
+|JVM & Garbage collector||2||
+|java.lang package||3||
+|java.util package apart from collections||4||
