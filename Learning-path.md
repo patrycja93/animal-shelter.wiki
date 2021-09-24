@@ -20,3 +20,6 @@ Vote on topic from 1 to 5.
 |JVM & Garbage collector||2||
 |java.lang package||3||
 |java.util package apart from collections||4||
+
+Resources for learning:
+* https://dev.to - nice portal with many interesting article
