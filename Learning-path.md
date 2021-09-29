@@ -29,3 +29,4 @@ Vote on topic from 1 to 5.
 
 ## Resources for learning:
 * https://dev.to - nice portal with many interesting article
+* https://spring.io/guides/tutorials/rest/ - how to build REST services
