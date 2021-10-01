@@ -8,6 +8,7 @@ Document hold Java's topics which are planned to be learned.
 |-------|-------------|------------|----------|
 |Collections| Basic collections, Interfaces & the most popular implementations, key features of List, Set as well as Map.| 19.08.2021 | yes |
 |Exception| How to throw exception in Java, good practices, how handle exception, runtime vs compile time exceptions, custom exceptions, exceptions vs errors.  | 14.09.2021 | yes |
+|Streams| |01.10.2021| no|
 
 ## Interview questions & answers
 
