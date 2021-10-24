@@ -15,6 +15,11 @@ Document hold Java's topics which are planned to be learned.
 |Topic|Question|Answer|
 |-----|--------|------|
 |Collections Framework|||
+|Exceptions|Jak zgłaszamy wyjątki?|W nagłówku metody umieszczamy "throws" i piszemy nazwę klasy|
+|Exceptions|Jak zasygnalizować, że metoda może zwrócić więcej niż jeden TYP wyjątku?| Po słówku "throws" napisać typy klas po przecinku|
+|Exceptions|Jakie wyjątki można łapać?|Te, które w hierarchii dziedziczenia, nie mają klasy RuntimeException.|
+|Exceptions|Jak należy prawidłowo przesłonić metodę, któa zgłasza wyjątek?| 1. Wyjątek w podklasie, nie może być bardziej ogólny niż w metodzie nadklasy. 2. Jeżeli metoda w nadklasie nie zgłasza wyjątku, metoda w podklasie też nie może zgłosić wyjątku.|
+|Exceptions|Jak przechwycić wyjątek?| W bloku try-catch.|
 
 ## Topic proposition
 
