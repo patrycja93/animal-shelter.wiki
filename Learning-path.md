@@ -22,17 +22,6 @@ Document hold Java's topics which are planned to be learned.
 |Exceptions|Jak należy prawidłowo przesłonić metodę, któa zgłasza wyjątek?| 1. Wyjątek w podklasie, nie może być bardziej ogólny niż w metodzie nadklasy. 2. Jeżeli metoda w nadklasie nie zgłasza wyjątku, metoda w podklasie też nie może zgłosić wyjątku.|
 |Exceptions|Jak przechwycić wyjątek?| W bloku try-catch.|
 
-## Topic proposition
-
-Vote on topic from 1 to 5.
-
-|Topic|Patrycja|Andrzej|Taken|
-|-----|--------|-------|-----|
-|Advanced Collections||2||
-|Exception in Java||4|yes|
-|JVM & Garbage collector||2||
-|java.lang package||3||
-|java.util package apart from collections||4||
 
 ## Resources for learning:
 * https://dev.to - nice portal with many interesting article
