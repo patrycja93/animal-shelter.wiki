@@ -26,3 +26,4 @@ Document hold Java's topics which are planned to be learned.
 ## Resources for learning:
 * https://dev.to - nice portal with many interesting article
 * https://spring.io/guides/tutorials/rest/ - how to build REST services
+* https://ondro.inginea.eu/index.php/new-features-in-java-versions-since-java-8/ - page describes changes in Java since version 8
